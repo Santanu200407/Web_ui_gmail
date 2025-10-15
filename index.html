@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gmail Clone</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<body class="bg-gray-100 h-screen flex">
+
+  <!-- Sidebar -->
+  <aside class="w-64 bg-white h-full p-4 flex flex-col border-r">
+    <button class="bg-red-600 text-white px-4 py-2 rounded w-full mb-4 hover:bg-red-700">Compose</button>
+    <ul class="space-y-2 text-gray-700">
+      <li class="flex items-center space-x-2 p-2 hover:bg-gray-200 rounded cursor-pointer">
+        <i class="fas fa-inbox"></i><span>Inbox</span>
+      </li>
+      <li class="flex items-center space-x-2 p-2 hover:bg-gray-200 rounded cursor-pointer">
+        <i class="fas fa-paper-plane"></i><span>Sent</span>
+      </li>
+      <li class="flex items-center space-x-2 p-2 hover:bg-gray-200 rounded cursor-pointer">
+        <i class="fas fa-file-alt"></i><span>Drafts</span>
+      </li>
+      <li class="flex items-center space-x-2 p-2 hover:bg-gray-200 rounded cursor-pointer">
+        <i class="fas fa-star"></i><span>Starred</span>
+      </li>
+      <li class="flex items-center space-x-2 p-2 hover:bg-gray-200 rounded cursor-pointer">
+        <i class="fas fa-trash"></i><span>Trash</span>
+      </li>
+    </ul>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="flex-1 flex flex-col">
+    
+    <!-- Header -->
+    <header class="bg-white flex items-center justify-between px-4 py-2 shadow">
+      <div class="flex items-center space-x-4">
+        <i class="fas fa-bars text-gray-600 cursor-pointer"></i>
+        <img src="https://ssl.gstatic.com/ui/v1/icons/mail/rfr/logo_gmail_lockup_default_1x_r2.png" alt="Gmail" class="h-6">
+      </div>
+      <div class="flex flex-1 mx-4">
+        <input type="text" placeholder="Search mail" class="flex-1 px-3 py-2 border rounded-l-full focus:outline-none focus:ring-2 focus:ring-blue-500">
+        <button class="bg-gray-200 px-4 py-2 rounded-r-full hover:bg-gray-300">
+          <i class="fas fa-magnifying-glass"></i>
+        </button>
+      </div>
+      <div class="flex items-center space-x-4">
+        <button class="text-gray-600 hover:bg-gray-200 p-2 rounded-full"><i class="fas fa-question-circle"></i></button>
+        <button class="text-gray-600 hover:bg-gray-200 p-2 rounded-full"><i class="fas fa-cog"></i></button>
+        <div class="w-8 h-8 rounded-full overflow-hidden cursor-pointer">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User Avatar" class="w-full h-full object-cover">
+        </div>
+      </div>
+    </header>
+
+    <!-- Email List -->
+
+<main class="flex-1 overflow-y-auto bg-gray-50 p-4">
+  <table class="w-full text-left">
+    <tbody class="space-y-2">
+      <!-- Email Row -->
+      <tr class="bg-white hover:bg-gray-100 border-b cursor-pointer">
+        <td class="px-4 py-2 font-bold">John Doe</td>
+        <td class="px-4 py-2">Meeting Reminder: Project Update</td>
+        <td class="px-4 py-2 text-gray-500 text-sm">10:30 AM</td>
+      </tr>
+
+      <tr class="bg-white hover:bg-gray-100 border-b cursor-pointer">
+        <td class="px-4 py-2 font-bold">Emma Watson</td>
+        <td class="px-4 py-2">Design Files for Review</td>
+        <td class="px-4 py-2 text-gray-500 text-sm">9:50 AM</td>
+      </tr>
+
+      <tr class="bg-white hover:bg-gray-100 border-b cursor-pointer">
+        <td class="px-4 py-2 font-bold">Mark Spencer</td>
+        <td class="px-4 py-2">Weekly Report Submission</td>
+        <td class="px-4 py-2 text-gray-500 text-sm">Yesterday</td>
+      </tr>
+
+      <tr class="bg-white hover:bg-gray-100 border-b cursor-pointer">
+        <td class="px-4 py-2 font-bold">Netflix</td>
+        <td class="px-4 py-2">Your Subscription Invoice</td>
+        <td class="px-4 py-2 text-gray-500 text-sm">Yesterday</td>
+      </tr>
+
+      <tr class="bg-white hover:bg-gray-100 border-b cursor-pointer">
+        <td class="px-4 py-2 font-bold">Amazon</td>
+        <td class="px-4 py-2">Order Confirmation #12345</td>
+        <td class="px-4 py-2 text-gray-500 text-sm">2 days ago</td>
+      </tr>
+
+      <tr class="bg-white hover:bg-gray-100 border-b cursor-pointer">
+        <td class="px-4 py-2 font-bold">Spotify</td>
+        <td class="px-4 py-2">Your Playlist Update</td>
+        <td class="px-4 py-2 text-gray-500 text-sm">2 days ago</td>
+      </tr>
+
+      <tr class="bg-white hover:bg-gray-100 border-b cursor-pointer">
+        <td class="px-4 py-2 font-bold">Google Alerts</td>
+        <td class="px-4 py-2">Daily News Summary</td>
+        <td class="px-4 py-2 text-gray-500 text-sm">3 days ago</td>
+      </tr>
+
+      <tr class="bg-white hover:bg-gray-100 border-b cursor-pointer">
+        <td class="px-4 py-2 font-bold">LinkedIn</td>
+        <td class="px-4 py-2">New Connection Requests</td>
+        <td class="px-4 py-2 text-gray-500 text-sm">3 days ago</td>
+      </tr>
+<tr class="bg-white hover:bg-gray-100 border-b cursor-pointer">
+        <td class="px-4 py-2 font-bold">Mark Spencer</td>
+        <td class="px-4 py-2">Weekly Report Submission</td>
+        <td class="px-4 py-2 text-gray-500 text-sm">Yesterday</td>
+      </tr>
+
+      <tr class="bg-white hover:bg-gray-100 border-b cursor-pointer">
+        <td class="px-4 py-2 font-bold">GitHub</td>
+        <td class="px-4 py-2">Alert account verification</td>
+        <td class="px-4 py-2 text-gray-500 text-sm">4 days ago</td>
+      </tr>
+    <tr class="bg-white hover:bg-gray-100 border-b cursor-pointer">
+        <td class="px-4 py-2 font-bold">Amazon</td>
+        <td class="px-4 py-2">Order shifted</td>
+        <td class="px-4 py-2 text-gray-500 text-sm">2 days ago</td>
+      </tr>
+      <tr class="bg-white hover:bg-gray-100 border-b cursor-pointer">
+        <td class="px-4 py-2 font-bold">Twitter</td>
+        <td class="px-4 py-2">New Followers</td>
+        <td class="px-4 py-2 text-gray-500 text-sm">4 days ago</td>
+      </tr>
+    <tr class="bg-white hover:bg-gray-100 border-b cursor-pointer">
+        <td class="px-4 py-2 font-bold">Amazon</td>
+        <td class="px-4 py-2">Order delivered</td>
+        <td class="px-4 py-2 text-gray-500 text-sm">2 days ago</td>
+      </tr>
+      <tr class="bg-white hover:bg-gray-100 border-b cursor-pointer">
+        <td class="px-4 py-2 font-bold">LinkedIn</td>
+        <td class="px-4 py-2">3 people viewed your profile</td>
+        <td class="px-4 py-2 text-gray-500 text-sm">3 days ago</td>
+      </tr>
+    </tbody>
+  </table>
+</main>
+
+
+  </div>
+
+</body>
+</html>
